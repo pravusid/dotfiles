@@ -75,6 +75,11 @@ docker-img() {
   fi
 }
 
+#@ docker-prune -- 빌드 캐시와 미사용 이미지 정리
+docker-prune() {
+  docker buildx prune -af && docker builder prune -af && docker image prune -af
+}
+
 #@ fd-nm -- 하위경로의 node_modules 디렉토리 검색
 fd-nm() {
   if [[ -x "$(command -v fd)" ]]; then
