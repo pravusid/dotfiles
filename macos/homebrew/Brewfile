@@ -128,8 +128,8 @@ brew "xan"
 brew "xcodes"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
-# Containerized environments for coding agents
-cask "dagger/tap/container-use"
+# Temporary notes with calculations and extensible features
+cask "antinote"
 # Multi-platform client-side cloud file encryption tool
 cask "cryptomator"
 # Universal database tool and SQL client
