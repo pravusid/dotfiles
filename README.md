@@ -2,9 +2,22 @@
 
 > my system configurations (dotfiles & instructions)
 
-## interactive shell
+## package/devtool manager
 
 - [Homebrew](./macos/homebrew/README.md)
+
+- mise
+
+  - <https://mise.jdx.dev/installing-mise.html>
+    - > the Homebrew formula can be substantially slower and larger, and package-manager releases may also trail a mise release.
+  - <https://x.com/jdxcode/status/2091176967051591881>
+    - > don't use homebrew to install mise!
+
+  ```sh
+  curl https://mise.run | sh
+  ```
+
+## interactive shell
 
 - zsh-defer
 

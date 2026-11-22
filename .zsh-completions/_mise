@@ -1,0 +1,7 @@
+#compdef mise
+
+# mise activate defines a shell function, so check zsh's external command table.
+if (( $+commands[mise] )); then
+  eval "$(mise completion zsh)"
+  _mise "$@"
+fi

@@ -78,8 +78,6 @@ brew "lnav"
 brew "mas"
 # Terminal image, video, directory, and Markdown viewer
 brew "mcat"
-# Polyglot runtime manager (asdf rust clone)
-brew "mise"
 # Deep clean and optimize your Mac
 brew "mole"
 # Open source relational database management system

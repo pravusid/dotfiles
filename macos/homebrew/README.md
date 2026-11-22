@@ -2,7 +2,7 @@
 
 ## Homebrew 설치
 
-- <https://brew.sh/ko/>
+- <https://brew.sh>
 - <https://github.com/Homebrew/install>
 
 ```sh
