@@ -14,7 +14,7 @@
     verbose = true
 
 [tag]
-    gpgsign = true
+    gpgSign = true
 
 [column]
     ui = auto
