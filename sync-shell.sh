@@ -63,6 +63,9 @@ echo "worktrunk.config.toml"
 mkdir -p ~/.config/herdr && ln -sf "$(pwd)"/herdr.config.toml ~/.config/herdr/config.toml
 echo "herdr.config.toml"
 
+ln -sf "$(pwd)"/starship.config.toml ~/.config/starship.toml
+echo "starship.config.toml"
+
 ln -sf "$(pwd)"/.sqliterc ~/.sqliterc
 echo ".sqliterc"
 

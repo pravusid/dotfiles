@@ -1,0 +1,5 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# account 또는 region 설정 시에만 표시
+[gcloud]
+format = '(on [$symbol$account(@$domain)(\($region\))]($style) )'
