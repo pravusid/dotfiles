@@ -8,3 +8,6 @@ export PATH="$HOME/.local/share/mise/shims:$PATH"
 
 # /etc/zshrc_Apple_Terminal
 export SHELL_SESSIONS_DISABLE=1
+
+export DO_NOT_TRACK=1
+export DISABLE_TELEMETRY=1
