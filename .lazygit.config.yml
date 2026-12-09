@@ -7,8 +7,8 @@ gui:
   enlargedSideViewLocation: top
 git:
   diffRenderers:
-    - command: delta --dark --side-by-side --paging=never
-    - command: delta --dark --paging=never
+    - command: delta --side-by-side --paging=never
+    - command: delta --paging=never
 keybinding:
   commits:
     moveDownCommit: <f7>
