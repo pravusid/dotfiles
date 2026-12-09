@@ -13,8 +13,10 @@ pnpm = "latest"
 "npm:@earendil-works/pi-coding-agent" = "latest"
 "npm:agent-browser" = "latest"
 "npm:dev3000" = "latest"
+"npm:cf" = "latest"
 "aqua:aws-cli" = "latest"
 "aqua:aws-sam-cli" = "latest"
+"vfox:gcloud" = "latest"
 
 [env]
 _.path = ["{{cwd}}/node_modules/.bin", "{{config_root}}/node_modules/.bin"]
