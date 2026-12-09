@@ -146,15 +146,25 @@ cask "dropbox"
 cask "figma"
 # Web browser
 cask "firefox"
+# Monospaced typeface with programming ligatures for terminals and editors
 cask "font-cascadia-code"
+# Monospaced programming font for Hangul and Latin
 cask "font-d2coding"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Monospaced Korean coding typeface from goorm
 cask "font-goorm-sans-code"
+# Monospaced typeface for Latin and Cyrillic
 cask "font-ibm-plex-mono"
+# Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic
 cask "font-ibm-plex-sans"
+# Neo-grotesque sans serif typeface for Korean and Latin
 cask "font-ibm-plex-sans-kr"
+# Sans serif typeface for Korean
 cask "font-noto-sans-cjk-kr"
+# Source Code Pro patched with Nerd Fonts developer icons
 cask "font-sauce-code-pro-nerd-font"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -204,11 +214,14 @@ cask "rapidapi"
 cask "rectangle-pro"
 # GUI for streamlined Redis application development
 cask "redis-insight"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # Open-source code editor
 cask "visual-studio-code"
 # Multiplayer code editor
 cask "zed"
 mas "Amphetamine", id: 937984704
+mas "App", id: 1356178125
 mas "Bitwarden", id: 1352778147
 mas "Color Picker", id: 1545870783
 mas "Command X", id: 6448461551
@@ -219,7 +232,6 @@ mas "Keynote", id: 361285480
 mas "Microsoft To Do", id: 1274495053
 mas "Notion Web Clipper", id: 1559269364
 mas "Numbers", id: 361304891
-mas "Outline", id: 1356178125
 mas "Pages", id: 361309726
 mas "RunCatNeo", id: 6757801838
 mas "Slack", id: 803453959
