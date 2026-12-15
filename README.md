@@ -17,31 +17,28 @@
   curl https://mise.run | sh
   ```
 
-## interactive shell
+## mise bootstrap
 
-- zsh-defer
-
-  ```sh
-  git clone https://github.com/romkatv/zsh-defer.git ~/.zsh-defer
-  ```
-
-- oh-my-zsh
-
-  ```sh
-  sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
-
-  # plugins
-  git clone https://github.com/zdharma-continuum/fast-syntax-highlighting.git ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/fast-syntax-highlighting
-  git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
-  git clone https://github.com/TamCore/autoupdate-oh-my-zsh-plugins $ZSH_CUSTOM/plugins/autoupdate
-  git clone https://github.com/jasonmccreary/git-trim.git $ZSH_CUSTOM/plugins/git-trim
-  ```
-
-## sync dotfiles
+`<env>`를 `private`(개인용) 또는 `work`(업무용) 으로 바꿔 dotfiles 저장소 루트에서 실행
 
 ```sh
-./sync-shell.sh
+# mise 설치 직후 현재 셸의 PATH에 추가
+export PATH="$HOME/.local/bin:$PATH"
+
+# 현재 설정 상태 확인
+mise -E <env> bootstrap status
+
+# 전체 실행 미리보기
+mise -E <env> bootstrap --update --dry-run
+# 최초 설치 및 증분 동기화
+mise -E <env> bootstrap --update
+# zsh 저장소만 업데이트하고 자동 완성 캐시 삭제
+mise bootstrap --only repos --update
 ```
+
+충돌하는 파일과 디렉터리를 모두 덮어쓰려면 필요한 내용을 먼저 백업한 뒤 `--force-dotfiles`를 추가해 재실행
+
+## files
 
 ### .zprofile
 

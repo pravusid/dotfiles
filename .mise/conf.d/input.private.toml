@@ -1,0 +1,3 @@
+[dotfiles]
+"~/.config/karabiner/karabiner.json" = { source = "../../macos/karabiner/karabiner.private.json", mode = "copy" }
+"~/.config/karabiner/assets" = { source = "../../macos/karabiner/assets", mode = "symlink" }

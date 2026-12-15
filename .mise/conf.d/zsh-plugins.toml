@@ -1,0 +1,7 @@
+[bootstrap.repos]
+"~/.zsh-defer" = { url = "https://github.com/romkatv/zsh-defer.git" }
+"~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git" }
+"~/.oh-my-zsh/custom/plugins/autoupdate" = { url = "https://github.com/TamCore/autoupdate-oh-my-zsh-plugins" }
+"~/.oh-my-zsh/custom/plugins/fast-syntax-highlighting" = { url = "https://github.com/zdharma-continuum/fast-syntax-highlighting.git" }
+"~/.oh-my-zsh/custom/plugins/git-trim" = { url = "https://github.com/jasonmccreary/git-trim.git" }
+"~/.oh-my-zsh/custom/plugins/zsh-autosuggestions" = { url = "https://github.com/zsh-users/zsh-autosuggestions.git" }

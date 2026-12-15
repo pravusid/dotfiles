@@ -2,17 +2,12 @@
 
 <https://pqrs.org/osx/karabiner/>
 
-Karabiner-Elements 실행
+Karabiner-Elements 실행 및 권한 승인
 
-## Karabiner 설정파일 Symlink
+## Karabiner 설정파일
 
-```sh
-cp -f "$(pwd)"/karabiner.json ~/.config/karabiner/karabiner.json
-rm -rf ~/.config/karabiner/assets && ln -sf "$(pwd)"/assets ~/.config/karabiner/assets
-```
-
-- [설정파일-mbp](./karabiner.json)
-- [설정파일-mba](./karabiner.mba.json)
+- [설정파일-private](./karabiner.private.json)
+- [설정파일-work](./karabiner.work.json)
 - [설정파일-complex-modifications](./assets/complex_modifications)
 
 ## Karabiner-Elements Settings
@@ -57,19 +52,4 @@ rm -rf ~/.config/karabiner/assets && ln -sf "$(pwd)"/assets ~/.config/karabiner/
 - <https://discussions.apple.com/thread/251108215?login=true>
 - <https://github.com/microsoft/vscode/issues/111950>
 
-`mkdir -p $HOME/Library/KeyBindings`
-
-`$HOME/Library/KeyBindings/DefaultKeyBinding.dict`
-
-```conf
-{
-  "\UF729"   = moveToBeginningOfLine:; // home
-  "\UF72B"   = moveToEndOfLine:; // end
-  "$\UF729"  = moveToBeginningOfLineAndModifySelection:; // shift-home
-  "$\UF72B"  = moveToEndOfLineAndModifySelection:; // shift-end
-  "^\UF729"  = moveToBeginningOfDocument:; // ctrl-home
-  "^\UF72B"  = moveToEndOfDocument:; // ctrl-end
-  "^$\UF729" = moveToBeginningOfDocumentAndModifySelection:; // ctrl-shift-home
-  "^$\UF72B" = moveToEndOfDocumentAndModifySelection:; // ctrl-shift-end
-}
-```
+[`$HOME/Library/KeyBindings/DefaultKeyBinding.dict`](./DefaultKeyBinding.dict)

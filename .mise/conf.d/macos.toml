@@ -1,0 +1,87 @@
+[bootstrap.settings.macos]
+defaults_entries = [
+  # 시스템 설정 > 메뉴 막대 > 메뉴 막대 제어 항목 > 배터리 > 배터리 옵션… > 퍼센트 보기 켬
+  { domain = "com.apple.controlcenter", key = "BatteryShowPercentage", host = "current", value = true },
+
+  # 시스템 설정 > 배터리 > 옵션 > 배터리를 사용하는 동안 비디오 스트리밍 최적화 켬 (모든 사용자)
+  { domain = "NSGlobalDomain", key = "com.apple.coremedia.optimizeVideoStreamingOnBattery", scope = "system", value = true },
+
+  # 시스템 설정 > 키보드 > 받아쓰기 > 단축키 > 🎤 누르기
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["164", "enabled"], value = false },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["164", "value", "type"], value = "standard" },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["164", "value", "parameters"], value = [65535, 65535, 0] },
+
+  # 시스템 설정 > 키보드 > 키보드 단축키…
+  # Dock > Dock 가리기 켜기/끄기 해제
+  # 디스플레이 > 디스플레이 밝기 감소·증가 해제
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["52", "enabled"], value = false },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["53", "enabled"], value = false },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["54", "enabled"], value = false },
+
+  # 데스크탑 보기, 빠른 메모, 게임 오버레이 해제
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["36", "enabled"], value = false },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["190", "enabled"], value = false },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["260", "enabled"], value = false },
+
+  # 윈도우 > 이분면 해제
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["240", "enabled"], value = false },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["241", "enabled"], value = false },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["242", "enabled"], value = false },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["243", "enabled"], value = false },
+  # 키보드 > 빠른 메뉴 보기 해제
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["159", "enabled"], value = false },
+
+  # 이전 입력 소스 해제, 다음 입력 소스 F18 (환경 공통)
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["60", "enabled"], value = false },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["61", "enabled"], value = true },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["61", "value", "type"], value = "standard" },
+  { domain = "com.apple.symbolichotkeys", key = "AppleSymbolicHotKeys", path = ["61", "value", "parameters"], value = [65535, 79, 8388608] },
+]
+
+[bootstrap.settings.macos.defaults."com.apple.desktopservices"]
+# 네트워크 드라이브에 .DS_Store 생성을 막는다.
+DSDontWriteNetworkStores = true
+
+[bootstrap.settings.macos.defaults."com.apple.dock"]
+# 시스템 설정 > 데스크탑 및 Dock > Dock
+autohide = true # 자동으로 Dock 가리기와 보기
+show-recents = false # Dock에서 제안된 앱 및 최근 앱 보기
+# 핫 코너… > 네 모서리 모두 ‘-’ 선택
+wvous-tl-corner = 1
+wvous-tr-corner = 1
+wvous-bl-corner = 1
+wvous-br-corner = 1
+
+[bootstrap.settings.macos.defaults."com.apple.HIToolbox"]
+# 시스템 설정 > 키보드 > 🌐 키를 누를 때 실행할 동작 > 안 함
+AppleFnUsageType = 0
+
+[bootstrap.settings.macos.defaults.NSGlobalDomain]
+# 시스템 설정 > 키보드
+AppleKeyboardUIMode = 2 # 키보드 탐색으로 컨트롤 간 초점 이동 (Ventura 이전에는 단축키 탭)
+"com.apple.keyboard.fnState" = true # 키보드 단축키… > 기능 키 > F1, F2 등의 키를 표준 기능 키로 사용
+
+# 키보드 > 텍스트 입력 > 입력 소스 > 편집… > 모든 입력 소스
+NSAutomaticSpellingCorrectionEnabled = false # 맞춤법 자동 수정
+NSAutomaticPeriodSubstitutionEnabled = false # 스페이스를 두 번 눌러 마침표 추가
+
+# 시스템 설정 > 트랙패드
+"com.apple.trackpad.scaling" = 1.0 # 포인트 및 클릭 > 이동 속도 5/9
+AppleEnableSwipeNavigateWithScrolls = true # 추가 제스처 > 페이지 쓸어넘기기 > 두 손가락으로 좌우로 스크롤하기
+
+[bootstrap.settings.macos.defaults."com.apple.AppleMultitouchTrackpad"]
+FirstClickThreshold = 0 # 포인트 및 클릭 > 클릭 > 가볍게
+# 추가 제스처
+TrackpadThreeFingerHorizSwipeGesture = 2 # 전체 화면 응용 프로그램 쓸어넘기기 > 세 손가락으로 왼쪽 또는 오른쪽으로 쓸어넘기기
+TrackpadThreeFingerVertSwipeGesture = 2 # Mission Control > 세 손가락으로 위로 쓸어올리기
+
+[bootstrap.settings.macos.defaults."com.apple.Spotlight"]
+# 시스템 설정 > Spotlight > 관련 콘텐츠 보기 및 시스템 결과의 파일·폴더 해제
+# 배열 전체를 교체하므로 적용 전에 기존 필터를 비교한다.
+EnabledPreferenceRules = ["Custom.relatedContents", "System.files", "System.folders"]
+# 재로그인·재부팅 후에도 클립보드 결과가 꺼져 있는지 확인한다.
+PasteboardHistoryEnabled = false
+
+[bootstrap.settings.macos.defaults."com.apple.assistant.support"]
+# 시스템 설정 > Spotlight > Apple의 검색 기능 향상에 기여하기 해제
+"Search Queries Data Sharing Status" = 2

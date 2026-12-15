@@ -1,0 +1,3 @@
+[dotfiles]
+"~/Library/KeyBindings/DefaultKeyBinding.dict" = { source = "../../macos/karabiner/DefaultKeyBinding.dict", mode = "copy" }
+"~/.config/linearmouse/linearmouse.json" = { source = "../../macos/linearmouse.json", mode = "copy" }

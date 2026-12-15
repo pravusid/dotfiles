@@ -1,0 +1,24 @@
+[dotfiles]
+"~/.zprofile" = { source = "../../.zprofile", mode = "symlink" }
+"~/.zshrc" = { source = "../../.zshrc", mode = "symlink" }
+"~/.zshrc_init" = { source = "../../.zshrc_init", mode = "symlink" }
+"~/.zshrc_history" = { source = "../../.zshrc_history", mode = "symlink" }
+"~/.zshrc_alias" = { source = "../../.zshrc_alias", mode = "symlink" }
+"~/.zshrc_func" = { source = "../../.zshrc_func", mode = "symlink" }
+"~/.zsh-completions" = { source = "../../.zsh-completions", mode = "symlink" }
+
+"~/.gitconfig" = { source = "../../.gitconfig", mode = "symlink" }
+"~/.gitconfig_private" = { source = "../../.gitconfig_private", mode = "symlink" }
+"~/.gitignore_global" = { source = "../../.gitignore_global", mode = "symlink" }
+
+"~/.vimrc" = { source = "../../.vimrc", mode = "symlink" }
+"~/.sqliterc" = { source = "../../.sqliterc", mode = "symlink" }
+
+"~/.config/bat/config" = { source = "../../.bat.conf", mode = "symlink" }
+"~/.config/lazygit/config.yml" = { source = "../../.lazygit.config.yml", mode = "symlink" }
+"~/.config/vale/.vale.ini" = { source = "../../.vale.ini", mode = "symlink" }
+"~/.config/ghostty/config" = { source = "../../ghostty.config", mode = "symlink" }
+"~/.config/starship.toml" = { source = "../../starship.config.toml", mode = "symlink" }
+"~/.config/mise/config.toml" = { source = "../../mise.config.toml", mode = "symlink" }
+"~/.config/worktrunk/config.toml" = { source = "../../worktrunk.config.toml", mode = "symlink" }
+"~/.config/herdr/config.toml" = { source = "../../herdr.config.toml", mode = "symlink" }
